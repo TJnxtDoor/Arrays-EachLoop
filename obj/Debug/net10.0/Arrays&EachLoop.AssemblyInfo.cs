@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Arrays&EachLoop")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a748bdeeaa42866d895a9c01994716760bad5209")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3ebef43b4de727b71bc3919568c3b5ea0d509e11")]
 [assembly: System.Reflection.AssemblyProductAttribute("Arrays&EachLoop")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Arrays&EachLoop")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
