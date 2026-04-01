@@ -1,0 +1,15 @@
+C:\Users\Tj\Documents\GitHub\Arrays&EachLoop\bin\Debug\net10.0\Arrays&EachLoop.exe
+C:\Users\Tj\Documents\GitHub\Arrays&EachLoop\bin\Debug\net10.0\Arrays&EachLoop.deps.json
+C:\Users\Tj\Documents\GitHub\Arrays&EachLoop\bin\Debug\net10.0\Arrays&EachLoop.runtimeconfig.json
+C:\Users\Tj\Documents\GitHub\Arrays&EachLoop\bin\Debug\net10.0\Arrays&EachLoop.dll
+C:\Users\Tj\Documents\GitHub\Arrays&EachLoop\bin\Debug\net10.0\Arrays&EachLoop.pdb
+C:\Users\Tj\Documents\GitHub\Arrays&EachLoop\obj\Debug\net10.0\Arrays&EachLoop.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Tj\Documents\GitHub\Arrays&EachLoop\obj\Debug\net10.0\Arrays&EachLoop.AssemblyInfoInputs.cache
+C:\Users\Tj\Documents\GitHub\Arrays&EachLoop\obj\Debug\net10.0\Arrays&EachLoop.AssemblyInfo.cs
+C:\Users\Tj\Documents\GitHub\Arrays&EachLoop\obj\Debug\net10.0\Arrays&EachLoop.csproj.CoreCompileInputs.cache
+C:\Users\Tj\Documents\GitHub\Arrays&EachLoop\obj\Debug\net10.0\Arrays&EachLoop.sourcelink.json
+C:\Users\Tj\Documents\GitHub\Arrays&EachLoop\obj\Debug\net10.0\Arrays&EachLoop.dll
+C:\Users\Tj\Documents\GitHub\Arrays&EachLoop\obj\Debug\net10.0\refint\Arrays&EachLoop.dll
+C:\Users\Tj\Documents\GitHub\Arrays&EachLoop\obj\Debug\net10.0\Arrays&EachLoop.pdb
+C:\Users\Tj\Documents\GitHub\Arrays&EachLoop\obj\Debug\net10.0\Arrays&EachLoop.genruntimeconfig.cache
+C:\Users\Tj\Documents\GitHub\Arrays&EachLoop\obj\Debug\net10.0\ref\Arrays&EachLoop.dll
